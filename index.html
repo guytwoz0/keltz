@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">PORT<span>FOLIO.</span></a>
+
+  <nav class="navigation" id="navigation">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <a href="#contact" class="header-button">LET'S TALK ↗</a>
+
+  <button class="menu-button" id="menuButton" aria-label="Toggle navigation">
+    ☰
+  </button>
+</header>
+
+<main>
+
+  <!-- HOME -->
+  <section class="hero section" id="home">
+
+    <div class="hero-left">
+      <p class="eyebrow"><span class="status-dot"></span> PERSONAL PORTFOLIO / 2026</p>
+
+      <h1>
+        HELLO,<br>
+        I'M <span>Keltz Rayver B. Taneo</span>
+      </h1>
+
+      <h2>Aspiring Aircraft Mechanical Engineer <span>Faith-Driven Dreamer
+</span></h2>
+
+      <p class="hero-description">
+        WWelcome to my portfolio! I'm a 2nd year college student
+        who loves learning, music, and basketball. This is where
+        I share my story, my skills, and the dreams I'm working toward.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="button-primary">EXPLORE MY WORK ↗</a>
+        <a href="#about" class="button-secondary">MORE ABOUT ME</a>
+      </div>
+
+      <div class="hero-bottom">
+        <span>BASED IN THE PHILIPPINES</span>
+        <span>AVAILABLE FOR OPPORTUNITIES ●</span>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="image-frame">
+        <img src="images/profile.jpg" alt="My Profile Picture">
+        <div class="image-label">FIG. 01 — PROFILE</div>
+      </div>
+
+      <div class="side-number">01 / 06</div>
+
+      <div class="yellow-square"></div>
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about-section" id="about">
+
+    <div class="section-heading">
+      <span class="section-number">01 — INTRODUCTION</span>
+      <h2>ABOUT <span>ME.</span></h2>
+    </div>
+
+    <div class="about-content">
+      <div class="about-label">
+        <span>WHO I AM</span>
+        <div class="small-line"></div>
+      </div>
+
+      <div class="about-text">
+        <h3>
+          I dream of becoming a successful mechanical engineer in the aviation field,
+          providing for my family, and paying back my mom for everything she's done.
+          I also want to share the word of God with as many people as I can.
+        </h3>
+
+        <p>
+          I'm Keltz, 19 years old and a 2nd year college student.
+          I was raised by a strong, loving mom who never stopped
+          making us feel loved even while raising us alone. Her
+          sacrifices and my faith in God inspire me every day.
+        </p>
+
+        <p>
+          I love playing basketball, playing online games, listening to music,
+          playing guitar, and watching movies and anime. These keep me relaxed,
+          creative, and inspired.
+        </p>
+
+        <div class="about-details">
+          <div>
+            <span>NAME</span>
+            <strong>Keltz Rayver B. Taneo</strong>
+          </div>
+          <div>
+            <span>CEBU, LILIOAN</span>
+            <strong>Philippines</strong>
+          </div>
+          <div>
+            <span>INTEREST</span>
+            <strong>BASKETBALL & MUSIC</strong>
+          </div>
+          <div>
+            <span>STATUS</span>
+            <strong>Student / Learner</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills-section" id="skills">
+
+    <div class="section-heading">
+      <span class="section-number">02 — WHAT I CAN DO</span>
+      <h2>MY <span>SKILLS.</span></h2>
+    </div>
+
+    <p class="section-description">
+      A growing collection of the things I know and continue to improve.
+    </p>
+
+    <div class="skills-list" id="skillsList"></div>
+
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section achievements-section" id="achievements">
+
+    <div class="section-heading">
+      <span class="section-number">04 — MILESTONES</span>
+      <h2>MY <span>ACHIEVEMENTS.</span></h2>
+    </div>
+
+    <div class="achievement-list" id="achievementList"></div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+
+    <div class="contact-content">
+      <span class="section-number">05 — GET IN TOUCH</span>
+
+      <h2>LET'S CREATE<br>SOMETHING <span>GREAT.</span></h2>
+
+      <p>
+        Have a question, an opportunity, or just want to connect?
+        Feel free to send me a message.
+      </p>
+
+      <a href="mailto:yourname@email.com" class="button-primary">
+        CONTACT ME ↗
+      </a>
+    </div>
+
+    <div class="contact-side">
+      <span>EMAIL ADDRESS</span>
+      <a href="mailto:yourname@email.com">yourname@email.com</a>
+
+      <span>SOCIAL MEDIA</span>
+      <a href="https://facebook.com/" target="_blank">Facebook ↗</a>
+      <a href="https://instagram.com/" target="_blank">Instagram ↗</a>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="footer">
+  <a href="#home" class="logo">PORT<span>FOLIO.</span></a>
+  <p>© <span id="year"></span> YOUR NAME. ALL RIGHTS RESERVED.</p>
+  <a href="#home">BACK TO TOP ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
